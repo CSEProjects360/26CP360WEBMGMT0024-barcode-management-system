@@ -1,0 +1,495 @@
+{
+  "admin": {
+    "email": "admin@example.com",
+    "password": "Admin@123",
+    "displayName": "System Admin",
+    "role": "admin"
+  },
+  "categories": [
+    "Barcode Stock Items",
+    "Barcode Suppliers",
+    "Barcode Stock Movements",
+    "Barcode Purchase Orders",
+    "Barcode Stock Alerts"
+  ],
+  "departments": [
+    "Inventory Admin",
+    "Store Manager",
+    "Purchase Officer",
+    "Warehouse Staff"
+  ],
+  "records": [
+    {
+      "title": "Barcode Printer Paper Reorder",
+      "description": "Stock Item Code: BSI-2026-0001 | Name: BSI-2026-0001 | Category: BSI-2026-0001 | Owner Name: Aarav Sharma",
+      "status": "Active"
+    },
+    {
+      "title": "Barcode Raw Material Batch",
+      "description": "Stock Item Code: BSI-2026-0002 | Name: BSI-2026-0002 | Category: BSI-2026-0002 | Owner Name: Diya Patel",
+      "status": "Pending Review"
+    },
+    {
+      "title": "Barcode Dispatch Carton",
+      "description": "Stock Item Code: BSI-2026-0003 | Name: BSI-2026-0003 | Category: BSI-2026-0003 | Owner Name: Rohan Mehta",
+      "status": "Approved"
+    },
+    {
+      "title": "Barcode Wireless Keyboard SKU",
+      "description": "Stock Item Code: BSI-2026-0004 | Name: BSI-2026-0004 | Category: BSI-2026-0004 | Owner Name: Ananya Rao",
+      "status": "In Progress"
+    },
+    {
+      "title": "Barcode Printer Paper Reorder",
+      "description": "Stock Item Code: BSI-2026-0005 | Name: BSI-2026-0005 | Category: BSI-2026-0005 | Owner Name: Kabir Singh",
+      "status": "Closed"
+    },
+    {
+      "title": "Barcode Raw Material Batch",
+      "description": "Stock Item Code: BSI-2026-0006 | Name: BSI-2026-0006 | Category: BSI-2026-0006 | Owner Name: Isha Nair",
+      "status": "Escalated"
+    },
+    {
+      "title": "Barcode Dispatch Carton",
+      "description": "Stock Item Code: BSI-2026-0007 | Name: BSI-2026-0007 | Category: BSI-2026-0007 | Owner Name: Arjun Verma",
+      "status": "Active"
+    },
+    {
+      "title": "Barcode Wireless Keyboard SKU",
+      "description": "Stock Item Code: BSI-2026-0008 | Name: BSI-2026-0008 | Category: BSI-2026-0008 | Owner Name: Meera Iyer",
+      "status": "Pending Review"
+    },
+    {
+      "title": "Barcode Printer Paper Reorder",
+      "description": "Stock Item Code: BSI-2026-0009 | Name: BSI-2026-0009 | Category: BSI-2026-0009 | Owner Name: Vivaan Joshi",
+      "status": "Approved"
+    },
+    {
+      "title": "Barcode Raw Material Batch",
+      "description": "Stock Item Code: BSI-2026-0010 | Name: BSI-2026-0010 | Category: BSI-2026-0010 | Owner Name: Sara Khan",
+      "status": "In Progress"
+    }
+  ],
+  "transactions": [
+    {
+      "type": "Record Stock In",
+      "amount": 100,
+      "note": "Record Stock In for barcode management with clear steps, ownership, and audit-ready status updates."
+    },
+    {
+      "type": "Record Stock Out",
+      "amount": 200,
+      "note": "Record Stock Out for barcode management with clear steps, ownership, and audit-ready status updates."
+    },
+    {
+      "type": "Review Reorder Alert",
+      "amount": 300,
+      "note": "Review Reorder Alert for barcode management with clear steps, ownership, and audit-ready status updates."
+    }
+  ],
+  "domainEntities": [
+    {
+      "name": "BarcodeStockItem",
+      "plural": "Barcode Stock Items",
+      "route": "/barcode-stock-items",
+      "seed": [
+        {
+          "stockItemCode": "BSI-2026-0001",
+          "name": "BSI-2026-0001",
+          "category": "BSI-2026-0001",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "sku": "BSI-2026-0001",
+          "quantity": "BSI-2026-0001",
+          "reorderLevel": "BSI-2026-0001",
+          "title": "Barcode Printer Paper Reorder"
+        },
+        {
+          "stockItemCode": "BSI-2026-0002",
+          "name": "BSI-2026-0002",
+          "category": "BSI-2026-0002",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "sku": "BSI-2026-0002",
+          "quantity": "BSI-2026-0002",
+          "reorderLevel": "BSI-2026-0002",
+          "title": "Barcode Raw Material Batch"
+        },
+        {
+          "stockItemCode": "BSI-2026-0003",
+          "name": "BSI-2026-0003",
+          "category": "BSI-2026-0003",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "sku": "BSI-2026-0003",
+          "quantity": "BSI-2026-0003",
+          "reorderLevel": "BSI-2026-0003",
+          "title": "Barcode Dispatch Carton"
+        },
+        {
+          "stockItemCode": "BSI-2026-0004",
+          "name": "BSI-2026-0004",
+          "category": "BSI-2026-0004",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "sku": "BSI-2026-0004",
+          "quantity": "BSI-2026-0004",
+          "reorderLevel": "BSI-2026-0004",
+          "title": "Barcode Wireless Keyboard SKU"
+        },
+        {
+          "stockItemCode": "BSI-2026-0005",
+          "name": "BSI-2026-0005",
+          "category": "BSI-2026-0005",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "sku": "BSI-2026-0005",
+          "quantity": "BSI-2026-0005",
+          "reorderLevel": "BSI-2026-0005",
+          "title": "Barcode Printer Paper Reorder"
+        },
+        {
+          "stockItemCode": "BSI-2026-0006",
+          "name": "BSI-2026-0006",
+          "category": "BSI-2026-0006",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "sku": "BSI-2026-0006",
+          "quantity": "BSI-2026-0006",
+          "reorderLevel": "BSI-2026-0006",
+          "title": "Barcode Raw Material Batch"
+        },
+        {
+          "stockItemCode": "BSI-2026-0007",
+          "name": "BSI-2026-0007",
+          "category": "BSI-2026-0007",
+          "ownerName": "Arjun Verma",
+          "status": "Active",
+          "sku": "BSI-2026-0007",
+          "quantity": "BSI-2026-0007",
+          "reorderLevel": "BSI-2026-0007",
+          "title": "Barcode Dispatch Carton"
+        },
+        {
+          "stockItemCode": "BSI-2026-0008",
+          "name": "BSI-2026-0008",
+          "category": "BSI-2026-0008",
+          "ownerName": "Meera Iyer",
+          "status": "Pending Review",
+          "sku": "BSI-2026-0008",
+          "quantity": "BSI-2026-0008",
+          "reorderLevel": "BSI-2026-0008",
+          "title": "Barcode Wireless Keyboard SKU"
+        },
+        {
+          "stockItemCode": "BSI-2026-0009",
+          "name": "BSI-2026-0009",
+          "category": "BSI-2026-0009",
+          "ownerName": "Vivaan Joshi",
+          "status": "Approved",
+          "sku": "BSI-2026-0009",
+          "quantity": "BSI-2026-0009",
+          "reorderLevel": "BSI-2026-0009",
+          "title": "Barcode Printer Paper Reorder"
+        },
+        {
+          "stockItemCode": "BSI-2026-0010",
+          "name": "BSI-2026-0010",
+          "category": "BSI-2026-0010",
+          "ownerName": "Sara Khan",
+          "status": "In Progress",
+          "sku": "BSI-2026-0010",
+          "quantity": "BSI-2026-0010",
+          "reorderLevel": "BSI-2026-0010",
+          "title": "Barcode Raw Material Batch"
+        }
+      ]
+    },
+    {
+      "name": "BarcodeSupplier",
+      "plural": "Barcode Suppliers",
+      "route": "/barcode-suppliers",
+      "seed": [
+        {
+          "supplierCode": "BS-2026-0001",
+          "name": "BS-2026-0001",
+          "category": "BS-2026-0001",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "city": "Pune",
+          "contact": "+91 9800000000",
+          "title": "Barcode Printer Paper Reorder"
+        },
+        {
+          "supplierCode": "BS-2026-0002",
+          "name": "BS-2026-0002",
+          "category": "BS-2026-0002",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "city": "Mumbai",
+          "contact": "+91 9800013791",
+          "title": "Barcode Raw Material Batch"
+        },
+        {
+          "supplierCode": "BS-2026-0003",
+          "name": "BS-2026-0003",
+          "category": "BS-2026-0003",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "city": "Bengaluru",
+          "contact": "+91 9800027582",
+          "title": "Barcode Dispatch Carton"
+        },
+        {
+          "supplierCode": "BS-2026-0004",
+          "name": "BS-2026-0004",
+          "category": "BS-2026-0004",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "city": "Hyderabad",
+          "contact": "+91 9800041373",
+          "title": "Barcode Wireless Keyboard SKU"
+        },
+        {
+          "supplierCode": "BS-2026-0005",
+          "name": "BS-2026-0005",
+          "category": "BS-2026-0005",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "city": "Ahmedabad",
+          "contact": "+91 9800055164",
+          "title": "Barcode Printer Paper Reorder"
+        },
+        {
+          "supplierCode": "BS-2026-0006",
+          "name": "BS-2026-0006",
+          "category": "BS-2026-0006",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "city": "Jaipur",
+          "contact": "+91 9800068955",
+          "title": "Barcode Raw Material Batch"
+        }
+      ]
+    },
+    {
+      "name": "BarcodeStockMovement",
+      "plural": "Barcode Stock Movements",
+      "route": "/barcode-stock-movements",
+      "seed": [
+        {
+          "stockMovementCode": "BSM-2026-0001",
+          "name": "BSM-2026-0001",
+          "category": "BSM-2026-0001",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "movementNo": "BSM-2026-0001",
+          "movementType": "BSM-2026-0001",
+          "quantity": "BSM-2026-0001",
+          "title": "Barcode Printer Paper Reorder"
+        },
+        {
+          "stockMovementCode": "BSM-2026-0002",
+          "name": "BSM-2026-0002",
+          "category": "BSM-2026-0002",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "movementNo": "BSM-2026-0002",
+          "movementType": "BSM-2026-0002",
+          "quantity": "BSM-2026-0002",
+          "title": "Barcode Raw Material Batch"
+        },
+        {
+          "stockMovementCode": "BSM-2026-0003",
+          "name": "BSM-2026-0003",
+          "category": "BSM-2026-0003",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "movementNo": "BSM-2026-0003",
+          "movementType": "BSM-2026-0003",
+          "quantity": "BSM-2026-0003",
+          "title": "Barcode Dispatch Carton"
+        },
+        {
+          "stockMovementCode": "BSM-2026-0004",
+          "name": "BSM-2026-0004",
+          "category": "BSM-2026-0004",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "movementNo": "BSM-2026-0004",
+          "movementType": "BSM-2026-0004",
+          "quantity": "BSM-2026-0004",
+          "title": "Barcode Wireless Keyboard SKU"
+        },
+        {
+          "stockMovementCode": "BSM-2026-0005",
+          "name": "BSM-2026-0005",
+          "category": "BSM-2026-0005",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "movementNo": "BSM-2026-0005",
+          "movementType": "BSM-2026-0005",
+          "quantity": "BSM-2026-0005",
+          "title": "Barcode Printer Paper Reorder"
+        },
+        {
+          "stockMovementCode": "BSM-2026-0006",
+          "name": "BSM-2026-0006",
+          "category": "BSM-2026-0006",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "movementNo": "BSM-2026-0006",
+          "movementType": "BSM-2026-0006",
+          "quantity": "BSM-2026-0006",
+          "title": "Barcode Raw Material Batch"
+        }
+      ]
+    },
+    {
+      "name": "BarcodePurchaseOrder",
+      "plural": "Barcode Purchase Orders",
+      "route": "/barcode-purchase-orders",
+      "seed": [
+        {
+          "purchaseOrderCode": "BPO-2026-0001",
+          "name": "BPO-2026-0001",
+          "category": "BPO-2026-0001",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "orderNo": "BPO-2026-0001",
+          "orderDate": "BPO-2026-0001",
+          "amount": "BPO-2026-0001",
+          "title": "Barcode Printer Paper Reorder"
+        },
+        {
+          "purchaseOrderCode": "BPO-2026-0002",
+          "name": "BPO-2026-0002",
+          "category": "BPO-2026-0002",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "orderNo": "BPO-2026-0002",
+          "orderDate": "BPO-2026-0002",
+          "amount": "BPO-2026-0002",
+          "title": "Barcode Raw Material Batch"
+        },
+        {
+          "purchaseOrderCode": "BPO-2026-0003",
+          "name": "BPO-2026-0003",
+          "category": "BPO-2026-0003",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "orderNo": "BPO-2026-0003",
+          "orderDate": "BPO-2026-0003",
+          "amount": "BPO-2026-0003",
+          "title": "Barcode Dispatch Carton"
+        },
+        {
+          "purchaseOrderCode": "BPO-2026-0004",
+          "name": "BPO-2026-0004",
+          "category": "BPO-2026-0004",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "orderNo": "BPO-2026-0004",
+          "orderDate": "BPO-2026-0004",
+          "amount": "BPO-2026-0004",
+          "title": "Barcode Wireless Keyboard SKU"
+        },
+        {
+          "purchaseOrderCode": "BPO-2026-0005",
+          "name": "BPO-2026-0005",
+          "category": "BPO-2026-0005",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "orderNo": "BPO-2026-0005",
+          "orderDate": "BPO-2026-0005",
+          "amount": "BPO-2026-0005",
+          "title": "Barcode Printer Paper Reorder"
+        },
+        {
+          "purchaseOrderCode": "BPO-2026-0006",
+          "name": "BPO-2026-0006",
+          "category": "BPO-2026-0006",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "orderNo": "BPO-2026-0006",
+          "orderDate": "BPO-2026-0006",
+          "amount": "BPO-2026-0006",
+          "title": "Barcode Raw Material Batch"
+        }
+      ]
+    },
+    {
+      "name": "BarcodeStockAlert",
+      "plural": "Barcode Stock Alerts",
+      "route": "/barcode-stock-alerts",
+      "seed": [
+        {
+          "stockAlertCode": "BSA-2026-0001",
+          "name": "BSA-2026-0001",
+          "category": "BSA-2026-0001",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "alertNo": "BSA-2026-0001",
+          "currentStock": "BSA-2026-0001",
+          "reorderLevel": "BSA-2026-0001",
+          "title": "Barcode Printer Paper Reorder"
+        },
+        {
+          "stockAlertCode": "BSA-2026-0002",
+          "name": "BSA-2026-0002",
+          "category": "BSA-2026-0002",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "alertNo": "BSA-2026-0002",
+          "currentStock": "BSA-2026-0002",
+          "reorderLevel": "BSA-2026-0002",
+          "title": "Barcode Raw Material Batch"
+        },
+        {
+          "stockAlertCode": "BSA-2026-0003",
+          "name": "BSA-2026-0003",
+          "category": "BSA-2026-0003",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "alertNo": "BSA-2026-0003",
+          "currentStock": "BSA-2026-0003",
+          "reorderLevel": "BSA-2026-0003",
+          "title": "Barcode Dispatch Carton"
+        },
+        {
+          "stockAlertCode": "BSA-2026-0004",
+          "name": "BSA-2026-0004",
+          "category": "BSA-2026-0004",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "alertNo": "BSA-2026-0004",
+          "currentStock": "BSA-2026-0004",
+          "reorderLevel": "BSA-2026-0004",
+          "title": "Barcode Wireless Keyboard SKU"
+        },
+        {
+          "stockAlertCode": "BSA-2026-0005",
+          "name": "BSA-2026-0005",
+          "category": "BSA-2026-0005",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "alertNo": "BSA-2026-0005",
+          "currentStock": "BSA-2026-0005",
+          "reorderLevel": "BSA-2026-0005",
+          "title": "Barcode Printer Paper Reorder"
+        },
+        {
+          "stockAlertCode": "BSA-2026-0006",
+          "name": "BSA-2026-0006",
+          "category": "BSA-2026-0006",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "alertNo": "BSA-2026-0006",
+          "currentStock": "BSA-2026-0006",
+          "reorderLevel": "BSA-2026-0006",
+          "title": "Barcode Raw Material Batch"
+        }
+      ]
+    }
+  ]
+}
